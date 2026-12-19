@@ -1,0 +1,555 @@
+BENCH400 Benchmark Report
+BENCH400 - version 0.1.0 - commit unavailable
+
+Benchmark configuration
+  Mode                       *ALL
+
+  CPU
+      Iterations (millions)  10
+      Workload               *ALL
+
+  Disk
+    IFS
+      File size (MiB)        8
+      Passes                 1
+      IFS scratch directory  /tmp
+
+    PF
+      File size (MiB)        1
+      Passes                 1
+
+========================================================[Benchmark results]=========================================================
+  Status Complete
+
++------------------+----------+-----------------+-------------+--------------+
+| Workload         | Status   |            Rate |   Elapsed s | Check        |
++------------------+----------+-----------------+-------------+--------------+
+| CPU [10M per workload]                                                     |
+| Integer workload | Complete |    1.37 Miter/s |    7.318690 | 7E6798F5     |
+| Floating-point   | Complete |    6.11 MFLOP/s |   13.097353 | 0.431959674  |
++------------------+----------+-----------------+-------------+--------------+
+| Disk (IFS) [8 MiB]                                                         |
+| Sync write       | Complete |      2.13 MiB/s |    3.747785 |              |
+| Warm read        | Complete |     22.06 MiB/s |    0.362601 |              |
++------------------+----------+-----------------+-------------+--------------+
+| Disk (PF) [1 MiB]                                                          |
+| Forced write     | Complete |      0.30 MiB/s |    3.366672 |              |
+| Warm read        | Complete |      1.00 MiB/s |    1.000728 |              |
++------------------+----------+-----------------+-------------+--------------+
+
+========================================================[System information]========================================================
+
+System
+  Name . . . . . . . . . . : RSRCH02
+  Serial . . . . . . . . . : 446147A
+  Machine type . . . . . . : 9401 150
+
+  Processor configuration:
+    MP01 - System Processor Card
+      Type-model . : 2270-000
+      Part . . . . : 0000090H9102
+      Feature  . . : 2270
+    SP01 - Service Processor Card
+      Type-model . : 6756-002
+      Part . . . . :
+      Feature  . . : unavailable
+
+  Main Storage:
+    MS01 - 64MB Main Storage Card
+      Slot . . . . : 1U
+      Part . . . . :
+      Feature  . . : #3110 (catalog)
+    MS02 - 64MB Main Storage Card
+      Slot . . . . : 1W
+      Part . . . . :
+      Feature  . . : #3110 (catalog)
+    MS03 - 64MB Main Storage Card
+      Slot . . . . : 1Y
+      Part . . . . :
+      Feature  . . : #3110 (catalog)
+
+
+Operating System
+  OS release . . . . . . . : V4R5M0
+  Primary OS language  . . : NLV 2924 (English)
+
+  Installed Products and PTFs
+
+    5769999 - 040500 - AS/400 Licensed Internal Code :
+      Product ID: 5769999
+      Release: V4R5M0
+      Installed PTFs (426)
+        Permanent (267)
+          RE00304 RE00292 RE00271 RE00227 RE00165 RE00164 RE00138 RE00103
+          QLL2924 MF25352 MF25304 MF25272 MF25262 MF25259 MF25246 MF25209
+          MF25201 MF25172 MF25156 MF25152 MF25101 MF25053 MF25047 MF25044
+          MF25028 MF25021 MF25012 MF25008 MF25006 MF25004 MF24983 MF24971
+          MF24963 MF24949 MF24938 MF24932 MF24927 MF24926 MF24925 MF24924
+          MF24923 MF24921 MF24920 MF24918 MF24914 MF24911 MF24910 MF24909
+          MF24907 MF24906 MF24904 MF24901 MF24900 MF24898 MF24894 MF24891
+          MF24888 MF24887 MF24883 MF24882 MF24876 MF24873 MF24869 MF24864
+          MF24856 MF24855 MF24853 MF24849 MF24848 MF24846 MF24842 MF24840
+          MF24838 MF24835 MF24832 MF24830 MF24828 MF24815 MF24811 MF24805
+          MF24804 MF24800 MF24798 MF24791 MF24784 MF24778 MF24775 MF24773
+          MF24770 MF24767 MF24759 MF24757 MF24753 MF24750 MF24744 MF24738
+          MF24734 MF24733 MF24732 MF24728 MF24726 MF24725 MF24723 MF24719
+          MF24718 MF24717 MF24715 MF24713 MF24708 MF24707 MF24702 MF24701
+          MF24699 MF24698 MF24697 MF24696 MF24695 MF24694 MF24688 MF24687
+          MF24685 MF24684 MF24683 MF24682 MF24681 MF24673 MF24668 MF24665
+          MF24664 MF24663 MF24662 MF24661 MF24659 MF24657 MF24654 MF24652
+          MF24651 MF24647 MF24645 MF24640 MF24634 MF24632 MF24629 MF24621
+          MF24618 MF24616 MF24608 MF24607 MF24606 MF24599 MF24589 MF24580
+          MF24578 MF24576 MF24568 MF24567 MF24565 MF24550 MF24536 MF24533
+          MF24532 MF24531 MF24527 MF24526 MF24524 MF24520 MF24518 MF24517
+          MF24516 MF24514 MF24512 MF24506 MF24504 MF24500 MF24492 MF24490
+          MF24487 MF24483 MF24482 MF24480 MF24479 MF24478 MF24476 MF24474
+          MF24473 MF24472 MF24469 MF24467 MF24466 MF24462 MF24461 MF24458
+          MF24457 MF24454 MF24453 MF24452 MF24451 MF24450 MF24449 MF24448
+          MF24447 MF24444 MF24437 MF24436 MF24434 MF24433 MF24431 MF24428
+          MF24427 MF24424 MF24423 MF24419 MF24416 MF24415 MF24413 MF24411
+          MF24410 MF24409 MF24407 MF24404 MF24399 MF24397 MF24396 MF24395
+          MF24394 MF24393 MF24392 MF24387 MF24386 MF24384 MF24380 MF24379
+          MF24377 MF24375 MF24374 MF24373 MF24369 MF24368 MF24362 MF24361
+          MF24360 MF24359 MF24350 MF24347 MF24344 MF24336 MF24335 MF24334
+          MF24329 MF24321 MF24320 MF24315 MF24314 MF24310 MF24309 MF24308
+          MF24297 MF24296 MF24288 MF24216 MF24073 MF24067 MF24028 MF24018
+          MF24002 MF23873 MF23857
+        Superseded (159)
+          MF25150 MF25088 MF25061 MF25045 MF25042 MF25024 MF24987 MF24928
+          MF24908 MF24905 MF24902 MF24886 MF24885 MF24884 MF24874 MF24871
+          MF24863 MF24862 MF24852 MF24851 MF24850 MF24847 MF24843 MF24826
+          MF24825 MF24823 MF24821 MF24820 MF24818 MF24816 MF24813 MF24812
+          MF24809 MF24802 MF24801 MF24795 MF24788 MF24783 MF24781 MF24774
+          MF24769 MF24765 MF24764 MF24761 MF24760 MF24758 MF24755 MF24749
+          MF24745 MF24743 MF24742 MF24737 MF24736 MF24735 MF24714 MF24710
+          MF24706 MF24705 MF24693 MF24691 MF24690 MF24686 MF24675 MF24670
+          MF24648 MF24643 MF24641 MF24638 MF24635 MF24633 MF24631 MF24628
+          MF24627 MF24625 MF24624 MF24610 MF24587 MF24582 MF24581 MF24573
+          MF24571 MF24570 MF24561 MF24557 MF24556 MF24555 MF24554 MF24548
+          MF24544 MF24540 MF24539 MF24538 MF24537 MF24535 MF24534 MF24528
+          MF24523 MF24521 MF24519 MF24507 MF24505 MF24503 MF24501 MF24495
+          MF24494 MF24489 MF24484 MF24471 MF24460 MF24459 MF24456 MF24446
+          MF24445 MF24443 MF24432 MF24429 MF24426 MF24425 MF24422 MF24421
+          MF24420 MF24412 MF24408 MF24406 MF24391 MF24390 MF24389 MF24388
+          MF24385 MF24382 MF24371 MF24367 MF24363 MF24352 MF24346 MF24345
+          MF24343 MF24342 MF24341 MF24340 MF24339 MF24338 MF24323 MF24319
+          MF24311 MF24305 MF24304 MF24303 MF24302 MF24301 MF24300 MF24299
+          MF24298 MF24295 MF24290 MF24283 MF24279 MF23941 MF23830
+
+    5769SS1 - 040500 - Operating System/400 :
+      Product ID: 5769SS1
+      Release: V4R5M0
+      Installed PTFs (270)
+        Permanent (154)
+          SF63548 SF63459 SF63445 SF63294 SF63286 SF63274 SF63268 SF63264
+          SF63252 SF63244 SF63238 SF63230 SF63226 SF63225 SF63223 SF63216
+          SF63215 SF63156 SF63149 SF63143 SF63141 SF63130 SF63129 SF63125
+          SF63122 SF63119 SF63113 SF63109 SF63094 SF63085 SF63083 SF63076
+          SF63059 SF63058 SF63057 SF63044 SF63043 SF63042 SF63037 SF63028
+          SF63016 SF63010 SF63005 SF62995 SF62990 SF62989 SF62985 SF62980
+          SF62959 SF62943 SF62939 SF62915 SF62911 SF62910 SF62906 SF62896
+          SF62893 SF62892 SF62889 SF62885 SF62881 SF62860 SF62848 SF62843
+          SF62831 SF62828 SF62806 SF62805 SF62798 SF62796 SF62795 SF62788
+          SF62784 SF62782 SF62780 SF62779 SF62767 SF62739 SF62729 SF62726
+          SF62718 SF62705 SF62704 SF62700 SF62697 SF62695 SF62693 SF62677
+          SF62665 SF62661 SF62657 SF62645 SF62644 SF62638 SF62615 SF62607
+          SF62589 SF62578 SF62552 SF62537 SF62532 SF62529 SF62528 SF62524
+          SF62507 SF62470 SF62469 SF62458 SF62438 SF62436 SF62432 SF62431
+          SF62429 SF62409 SF62408 SF62406 SF62398 SF62393 SF62391 SF62390
+          SF62348 SF62347 SF62340 SF62335 SF62333 SF62325 SF62313 SF62293
+          SF62291 SF62259 SF62258 SF62257 SF62251 SF62250 SF62239 SF62226
+          SF62190 SF62181 SF62157 SF62156 SF62154 SF62143 SF62133 SF62129
+          SF62125 SF61791 SF61790 SF61618 SF61615 SF61415 SF61355 AP00227
+          AP00138 AP00103
+        Superseded (116)
+          SF63353 SF63155 SF63144 SF63115 SF63114 SF63112 SF63111 SF63096
+          SF63095 SF63081 SF63063 SF63033 SF63017 SF63014 SF63012 SF63011
+          SF63002 SF62981 SF62977 SF62950 SF62920 SF62916 SF62909 SF62887
+          SF62886 SF62845 SF62840 SF62839 SF62834 SF62822 SF62803 SF62797
+          SF62775 SF62768 SF62766 SF62765 SF62763 SF62761 SF62758 SF62752
+          SF62749 SF62748 SF62747 SF62731 SF62730 SF62727 SF62724 SF62712
+          SF62710 SF62708 SF62706 SF62691 SF62681 SF62679 SF62678 SF62675
+          SF62660 SF62656 SF62654 SF62616 SF62603 SF62601 SF62591 SF62568
+          SF62567 SF62545 SF62522 SF62475 SF62457 SF62456 SF62455 SF62449
+          SF62428 SF62427 SF62414 SF62413 SF62402 SF62401 SF62388 SF62378
+          SF62374 SF62368 SF62367 SF62362 SF62351 SF62346 SF62345 SF62342
+          SF62341 SF62338 SF62336 SF62328 SF62309 SF62299 SF62298 SF62249
+          SF62246 SF62245 SF62230 SF62225 SF62199 SF62189 SF62178 SF62177
+          SF62176 SF62175 SF62174 SF62173 SF62172 SF62171 SF62148 SF62140
+          SF62134 SF62132 SF62128 SF61661
+
+    1TMELCF - 030700 - Tivoli Management Agent for AS/400 :
+      Product ID: 1TMELCF
+      Release: V3R7M0
+      Installed PTFs (0)
+
+    5763XD1 - 030200 - Client Access/400 Optimized for Windows :
+      Product ID: 5763XD1
+      Release: V3R2M0
+      Installed PTFs (0)
+
+    5763XK1 - 030100 - Client Access/400 for Windows 3.1 :
+      Product ID: 5763XK1
+      Release: V3R1M0
+      Installed PTFs (216)
+        Permanent (146)
+          XK1310C XK1310B XK1310A SF45542 SF45536 SF45534 SF43989 SF43988
+          SF43984 SF43858 SF43851 SF43579 SF43498 SF43153 SF43109 SF43108
+          SF43107 SF43106 SF43105 SF43104 SF43103 SF43074 SF43072 SF43069
+          SF43068 SF43067 SF43057 SF43052 SF43043 SF43042 SF43015 SF42987
+          SF42986 SF42982 SF42977 SF42976 SF42968 SF42964 SF42962 SF42939
+          SF42934 SF42933 SF42910 SF42902 SF42901 SF42899 SF42896 SF42857
+          SF42856 SF42829 SF42721 SF42691 SF42656 SF42653 SF42649 SF42648
+          SF42606 SF42542 SF42512 SF42490 SF42485 SF42480 SF42479 SF42287
+          SF42272 SF42266 SF41731 SF41730 SF41724 SF41702 SF41701 SF41699
+          SF41667 SF41635 SF41619 SF41521 SF41348 SF41330 SF41329 SF40778
+          SF40769 SF40762 SF40759 SF40743 SF40742 SF40741 SF40740 SF40739
+          SF40738 SF40737 SF40736 SF40735 SF40734 SF40725 SF40721 SF40712
+          SF40711 SF40701 SF40700 SF40698 SF40696 SF40695 SF40679 SF40676
+          SF40672 SF40667 SF40665 SF40663 SF40662 SF40661 SF40660 SF40655
+          SF40654 SF40653 SF40652 SF40647 SF40637 SF40625 SF40611 SF40610
+          SF40607 SF40604 SF40594 SF40590 SF40587 SF40579 SF40539 SF40535
+          SF40534 SF40530 SF40529 SF40525 SF40519 SF40515 SF40457 SF40367
+          SF40366 SF40303 SF40294 SF40282 SF40274 SF40078 SF39980 SF39978
+          SF39779 SF39772
+        Superseded (70)
+          SF42988 SF42983 SF42978 SF42974 SF42973 SF42972 SF42971 SF42970
+          SF42969 SF42965 SF42932 SF42906 SF42905 SF42645 SF42328 SF42256
+          SF41969 SF41967 SF41844 SF41843 SF41841 SF41800 SF41799 SF41798
+          SF41755 SF41727 SF41711 SF41710 SF41700 SF41698 SF41697 SF41696
+          SF41684 SF41665 SF41641 SF41590 SF41589 SF41588 SF41587 SF41586
+          SF41585 SF41584 SF41583 SF41582 SF41567 SF41566 SF41565 SF41550
+          SF41549 SF41531 SF41530 SF41529 SF41528 SF41503 SF41501 SF41473
+          SF41460 SF41453 SF41451 SF41449 SF41446 SF41445 SF41440 SF41349
+          SF40905 SF40699 SF40669 SF40508 SF40472 SF40223
+
+    5769AF1 - 040400 - IBM AFP Utilities for AS/400 :
+      Product ID: 5769AF1
+      Release: V4R4M0
+      Installed PTFs (0)
+
+    5769AS1 - 040500 - IBM WebSphere Application Server :
+      Product ID: 5769AS1
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    5769BR1 - 040400 - Backup Recovery and Media Services for AS/400 :
+      Product ID: 5769BR1
+      Release: V4R4M0
+      Installed PTFs (6)
+        Permanent (5)
+          SF55840 SF54177 SF53645 BR1440B BR1440A
+        Superseded (1)
+          SF54811
+
+    5769CB1 - 040400 - ILE COBOL for AS/400 :
+      Product ID: 5769CB1
+      Release: V4R4M0
+      Installed PTFs (0)
+
+    5769CM1 - 040400 - Communications Utilities/400 :
+      Product ID: 5769CM1
+      Release: V4R4M0
+      Installed PTFs (0)
+
+    5769CX2 - 040400 - ILE C for AS/400 :
+      Product ID: 5769CX2
+      Release: V4R4M0
+      Installed PTFs (2)
+        Permanent (2)
+          SF53666 SF53585
+
+    5769DG1 - 040500 - IBM HTTP Server for AS/400 :
+      Product ID: 5769DG1
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    5769DP3 - 040500 - DataPropagator Relational for AS/400 :
+      Product ID: 5769DP3
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    5769JC1 - 040500 - AS/400 Toolbox for Java :
+      Product ID: 5769JC1
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    5769JS1 - 040400 - Job Scheduler for AS/400 :
+      Product ID: 5769JS1
+      Release: V4R4M0
+      Installed PTFs (0)
+
+    5769JV1 - 040500 - AS/400 Developer Kit for Java :
+      Product ID: 5769JV1
+      Release: V4R5M0
+      Installed PTFs (23)
+        Permanent (12)
+          SF62088 SF62087 SF62086 SF62085 SF61556 SF60481 SF59773 SF59752
+          SF59353 SF59311 JV1N04A JV1N03A
+        Superseded (11)
+          SF62079 SF61954 SF61625 SF61500 SF61221 SF60950 SF60737 SF60255
+          SF59676 SF59660 SF59334
+
+    5769PM1 - 040500 - Performance Management/400 :
+      Product ID: 5769PM1
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    5769PT1 - 040500 - Performance Tools for AS/400 - Base :
+      Product ID: 5769PT1
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    5769PW1 - 040400 - Application Development ToolSet/400 -SEU :
+      Product ID: 5769PW1
+      Release: V4R4M0
+      Installed PTFs (0)
+
+    5769QU1 - 040500 - Query for AS/400 :
+      Product ID: 5769QU1
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    5769RD1 - 040500 - OnDemand Base :
+      Product ID: 5769RD1
+      Release: V4R5M0
+      Installed PTFs (1)
+        Permanent (1)
+          SF60379
+
+    5769RG1 - 040400 - ILE RPG :
+      Product ID: 5769RG1
+      Release: V4R4M0
+      Installed PTFs (0)
+
+    5769ST1 - 040500 - DB2 Query Manager and SQL Development Kit for AS/400 :
+      Product ID: 5769ST1
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    5769TC1 - 040500 - AS/400 TCP/IP Connectivity Utilities/400 :
+      Product ID: 5769TC1
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    5769WSV - 040500 - IBM AS/400 Integration for Windows Server :
+      Product ID: 5769WSV
+      Release: V4R5M0
+      Installed PTFs (1)
+        Permanent (1)
+          SF60751
+
+    5769XE1 - 040500 - Client Access/400 Express for Windows :
+      Product ID: 5769XE1
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    5769XW1 - 040500 - Client Access/400 Windows Family Base :
+      Product ID: 5769XW1
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJDGP01 - 040500 - AS/400 Licensed Internal Code - AJDGP01 9400DGP :
+      Product ID: AJDGP01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJDG301 - 040500 - AS/400 Licensed Internal Code - AJDG301 9400DG3 :
+      Product ID: AJDG301
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJEAA01 - 040500 - AS/400 Licensed Internal Code - AJEAA01 9400EAA :
+      Product ID: AJEAA01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJEAR01 - 040500 - AS/400 Licensed Internal Code - AJEAR01 9400EAR :
+      Product ID: AJEAR01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJEDA00 - 040500 - AS/400 Licensed Internal Code - AJEDA00 9400EDA :
+      Product ID: AJEDA00
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJEHL00 - 040500 - AS/400 Licensed Internal Code - AJEHL00 9400EHL :
+      Product ID: AJEHL00
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJEMM01 - 040500 - AS/400 Licensed Internal Code - AJEMM01 9400EMM :
+      Product ID: AJEMM01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJENV00 - 040500 - AS/400 Licensed Internal Code - AJENV00 9400ENV :
+      Product ID: AJENV00
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJEPO00 - 040500 - AS/400 Licensed Internal Code - AJEPO00 9400EPO :
+      Product ID: AJEPO00
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJEQU00 - 040500 - AS/400 Licensed Internal Code - AJEQU00 9400EQU :
+      Product ID: AJEQU00
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJER101 - 040500 - AS/400 Licensed Internal Code - AJER101 9400ER1 :
+      Product ID: AJER101
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGAK01 - 040500 - AS/400 Licensed Internal Code - AJGAK01 9400GAK :
+      Product ID: AJGAK01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGAW01 - 040500 - AS/400 Licensed Internal Code - AJGAW01 9400GAW :
+      Product ID: AJGAW01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGAX01 - 040500 - AS/400 Licensed Internal Code - AJGAX01 9400GAX :
+      Product ID: AJGAX01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGDF01 - 040500 - AS/400 Licensed Internal Code - AJGDF01 9400GDF :
+      Product ID: AJGDF01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGJH01 - 040500 - AS/400 Licensed Internal Code - AJGJH01 9400GJH :
+      Product ID: AJGJH01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGJR01 - 040500 - AS/400 Licensed Internal Code - AJGJR01 9400GJR :
+      Product ID: AJGJR01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGJS01 - 040500 - AS/400 Licensed Internal Code - AJGJS01 9400GJS :
+      Product ID: AJGJS01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGJT01 - 040500 - AS/400 Licensed Internal Code - AJGJT01 9400GJT :
+      Product ID: AJGJT01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGJZ01 - 040500 - AS/400 Licensed Internal Code - AJGJZ01 9400GJZ :
+      Product ID: AJGJZ01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGJ601 - 040500 - AS/400 Licensed Internal Code - AJGJ601 9400GJ6 :
+      Product ID: AJGJ601
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGLD01 - 040500 - AS/400 Licensed Internal Code - AJGLD01 9400GLD :
+      Product ID: AJGLD01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJGW701 - 040500 - AS/400 Licensed Internal Code - AJGW701 9400GW7 :
+      Product ID: AJGW701
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJLAF01 - 040500 - AS/400 Licensed Internal Code - AJLAF01 9400LAF :
+      Product ID: AJLAF01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJLAG01 - 040500 - AS/400 Licensed Internal Code - AJLAG01 9400LAG :
+      Product ID: AJLAG01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJLAN01 - 040500 - AS/400 Licensed Internal Code - AJLAN01 9400LAN :
+      Product ID: AJLAN01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJLXC01 - 040500 - AS/400 Licensed Internal Code - AJLXC01 9400LXC :
+      Product ID: AJLXC01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJLYC01 - 040500 - AS/400 Licensed Internal Code - AJLYC01 9400LYC :
+      Product ID: AJLYC01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJLYD01 - 040500 - AS/400 Licensed Internal Code - AJLYD01 9400LYD :
+      Product ID: AJLYD01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJLYE01 - 040500 - AS/400 Licensed Internal Code - AJLYE01 9400LYE :
+      Product ID: AJLYE01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJLYF01 - 040500 - AS/400 Licensed Internal Code - AJLYF01 9400LYF :
+      Product ID: AJLYF01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJLYG01 - 040500 - AS/400 Licensed Internal Code - AJLYG01 9400LYG :
+      Product ID: AJLYG01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJSCB01 - 040500 - AS/400 Licensed Internal Code - AJSCB01 9400SCB :
+      Product ID: AJSCB01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJSDH00 - 040500 - AS/400 Licensed Internal Code - AJSDH00 9400SDH :
+      Product ID: AJSDH00
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJSDJ01 - 040500 - AS/400 Licensed Internal Code - AJSDJ01 9400SDJ :
+      Product ID: AJSDJ01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJSGK01 - 040500 - AS/400 Licensed Internal Code - AJSGK01 9400SGK :
+      Product ID: AJSGK01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJSGM01 - 040500 - AS/400 Licensed Internal Code - AJSGM01 9400SGM :
+      Product ID: AJSGM01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+    AJSLP01 - 040500 - AS/400 Licensed Internal Code - AJSLP01 9400SLP :
+      Product ID: AJSLP01
+      Release: V4R5M0
+      Installed PTFs (0)
+
+
+DASD
+  ASP 1 (System):
+    Capacity . . . : Total: 12785 MB | Available: 8042 MB (63 %) | Used: 4743 MB (37 %)
+    DD002
+      Type-model . : 6607-050
+      Serial . . . : 67-0B1C6B0
+      Capacity . . : Total: 4195 MB | Available: 2475 MB (59 %) | Used: 1720 MB (41 %)
+      Feature  . . : #6607
+    DD001
+      Type-model . : 6713-050
+      Serial . . . : 68-027257A
+      Capacity . . : Total: 8590 MB | Available: 5568 MB (65 %) | Used: 3022 MB (35 %)
+      Feature  . . : #6713

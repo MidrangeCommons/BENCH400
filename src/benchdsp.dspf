@@ -1,0 +1,146 @@
+     A                                      DSPSIZ(24 80 *DS3)
+     A                                      INDARA
+     A                                      CA03(03 'Exit')
+     A                                      CA12(12 'Back')
+     A          R MAINMENU
+     A                                  1  3'BENCH400'
+     A                                      COLOR(BLU)
+     A                                  1 34'Benchmark menu'
+     A                                      COLOR(WHT) DSPATR(HI)
+     A                                  2 62'System:'
+     A            SYSTEM         8A  O  2 72
+     A                                  4  3'Select a benchmark'
+     A                                      DSPATR(HI)
+     A                                  6  5'1. Generic'
+     A                                  6 20'CPU, IFS and physical-file tests'
+     A                                  7  5'2. CPU'
+     A                                  7 20'Integer and floating-point tests'
+     A                                  8  5'3. Disk (IFS)'
+     A                                  8 20'Synchronized writes and warm reads'
+     A                                  9  5'4. Disk (PF)'
+     A                                  9 20'Native database physical file'
+     A                                 21  3'Selection:'
+     A            CHOICE         1A  B 21 14
+     A                                      DSPATR(PC)
+     A            MENUERR       75A  O 20  3
+     A                                      COLOR(RED)
+     A                                 23  3'Enter=Select  F3=Exit  F12=Back'
+     A                                      COLOR(BLU)
+     A          R SETUP
+     A                                      CF06(06 'Start')
+     A                                  1  3'BENCH400'
+     A                                      COLOR(BLU)
+     A N44                              1 34'Benchmark setup'
+     A                                      COLOR(WHT) DSPATR(HI)
+     A  44                              1 29'Generic benchmark setup'
+     A                                      COLOR(WHT) DSPATR(HI)
+     A                                  2 62'System:'
+     A            SYSTEM         8A  O  2 72
+     A            BENCHMARK     75A  O  4  3
+     A                                      DSPATR(HI)
+     A N41                              5  7'Iterations (millions)'
+     A N41        CPUMIL         4A  B  5 30
+     A                                      DSPATR(PC)
+     A N41                              6  7'Workload'
+     A N41        CPULOAD        8A  B  6 30
+     A N41                              6 41'*ALL, *INT, *FLOAT'
+     A  44                              8  3'Disk'
+     A                                      DSPATR(HI)
+     A  44                              9  5'IFS'
+     A                                      COLOR(WHT)
+     A N42                             10  7'File size (MiB)'
+     A N42        SIZE           3A  B 10 30
+     A  41                                  DSPATR(PC)
+     A N42                             11  7'Passes'
+     A N42        PASSES         3A  B 11 30
+     A N43                             12  7'IFS scratch directory'
+     A N43        DIR           50A  B 12 30
+     A                                      CHECK(LC)
+     A  44                             14  5'PF'
+     A                                      COLOR(WHT)
+     A  44                             15  7'File size (MiB)'
+     A  44        PFSIZE         3A  B 15 30
+     A  44                             16  7'Passes'
+     A  44        PFPASSES       3A  B 16 30
+     A            SETUPERR      75A  O 20  3
+     A                                      COLOR(RED)
+     A                                 23  3'Enter=Start   F3=Exit   F12=Back'
+     A                                      COLOR(BLU)
+     A          R PRINTSET
+     A                                  1  3'BENCH400'
+     A                                      COLOR(BLU)
+     A                                  1 34'Print benchmark'
+     A                                      COLOR(WHT) DSPATR(HI)
+     A                                  2 62'System:'
+     A            SYSTEM         8A  O  2 72
+     A                                  4  3'Include system information'
+     A            SYSINFO        4A  B  4 31
+     A                                      DSPATR(PC)
+     A                                  4 40'*YES, *NO'
+     A            PRINTERR      75A  O 20  3
+     A                                      COLOR(RED)
+     A                                 23  3'Enter=Print   F3=Exit   F12=Back'
+     A                                      COLOR(BLU)
+     A          R RUNTEST
+     A  45                                  INVITE
+     A N45                                  CA10(10 'Print')
+     A                                  1  3'BENCH400'
+     A                                      COLOR(BLU)
+     A                                  1 33'Benchmark status'
+     A                                      COLOR(WHT) DSPATR(HI)
+     A                                  2 62'System:'
+     A            SYSTEM         8A  O  2 72
+     A                                  4  3'+---------------------------------+
+     A                                      ----------------------------------+
+     A                                      -+'
+     A                                  5  3'|'
+     A            BAR           66A  O  5  5
+     A                                      DSPATR(RI) COLOR(GRN)
+     A                                  5 72'|'
+     A            PERCENT        5A  O  5 74
+     A                                      COLOR(WHT)
+     A                                  6  3'+---------------------------------+
+     A                                      ----------------------------------+
+     A                                      -+'
+     A            STATUS        70A  O  7  3
+     A  38                                  COLOR(RED)
+     A            COLUMNS       75A  O  9  3
+     A                                      COLOR(WHT)
+     A            ROW1          75A  O 10  3
+     A  60                                  COLOR(TRQ) DSPATR(HI)
+     A  47                                  COLOR(WHT)
+     A            ROW2          75A  O 11  3
+     A  61                                  COLOR(TRQ) DSPATR(HI)
+     A  48                                  COLOR(WHT)
+     A            ROW3          75A  O 12  3
+     A  62                                  COLOR(TRQ) DSPATR(HI)
+     A  49                                  COLOR(WHT)
+     A            ROW4          75A  O 13  3
+     A  63                                  COLOR(TRQ) DSPATR(HI)
+     A  50                                  COLOR(WHT)
+     A            ROW5          75A  O 14  3
+     A  64                                  COLOR(TRQ) DSPATR(HI)
+     A  51                                  COLOR(WHT)
+     A            ROW6          75A  O 15  3
+     A  65                                  COLOR(TRQ) DSPATR(HI)
+     A  52                                  COLOR(WHT)
+     A            ROW7          75A  O 16  3
+     A  66                                  COLOR(TRQ) DSPATR(HI)
+     A  53                                  COLOR(WHT)
+     A            ROW8          75A  O 17  3
+     A  67                                  COLOR(TRQ) DSPATR(HI)
+     A  54                                  COLOR(WHT)
+     A            ROW9          75A  O 18  3
+     A  68                                  COLOR(TRQ) DSPATR(HI)
+     A  55                                  COLOR(WHT)
+     A            ROW10         75A  O 19  3
+     A  69                                  COLOR(TRQ) DSPATR(HI)
+     A  56                                  COLOR(WHT)
+     A            ROW11         75A  O 20  3
+     A  70                                  COLOR(TRQ) DSPATR(HI)
+     A  57                                  COLOR(WHT)
+     A            PRINTMSG      75A  O 21  3
+     A            DETAIL        75A  O 22  3
+     A  38                                  COLOR(RED)
+     A            KEYS          75A  O 23  3
+     A                                      COLOR(BLU)

@@ -1,0 +1,32 @@
+BENCH400 Benchmark Report
+BENCH400 - version 0.1.0 - commit unavailable
+Benchmark configuration
+  Mode                       *ALL
+  CPU
+      Iterations (millions)  1
+      Workload               *ALL
+  Disk
+    IFS
+      File size (MiB)        1
+      Passes                 2
+      IFS scratch directory  /tmp
+    PF
+      File size (MiB)        1
+      Passes                 2
+========================================================[Benchmark results]=========================================================
+  Status Complete
++------------------+----------+-----------------+-------------+--------------+
+| Workload         | Status   |            Rate |   Elapsed s | Check        |
++------------------+----------+-----------------+-------------+--------------+
+| CPU [1M per workload]                                                      |
+| Integer workload | Complete |    1.34 Miter/s |    0.747855 | 33C657F5     |
+| Floating-point   | Complete |    5.92 MFLOP/s |    1.352425 | 2.116839146  |
++------------------+----------+-----------------+-------------+--------------+
+| Disk (IFS) [1 MiB]                                                         |
+| Sync write       | Complete |      1.91 MiB/s |    1.046773 |              |
+| Warm read        | Complete |     25.07 MiB/s |    0.079792 |              |
++------------------+----------+-----------------+-------------+--------------+
+| Disk (PF) [1 MiB]                                                          |
+| Forced write     | Complete |      0.26 MiB/s |    7.768279 |              |
+| Warm read        | Complete |      0.95 MiB/s |    2.105937 |              |
++------------------+----------+-----------------+-------------+--------------+
